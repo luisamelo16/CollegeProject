@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Principal</title>
+    <link rel="stylesheet" href="css/menu_horizontal.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="portfólios.html">Portfólio e Projetos</a></li>
+          <li><a href="novidades.html">Novidade</a></li>
+          <li><a href="contato.html">Contatos</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="home">
+      <div class="conteudo-principal">
+        <div id="typewriter"></div>
+        <span class="cursor"></span>
+        <div class="section"></div>
+        <p>
+          Somos cinco estudantes de Desenvolvimento Web na Veiga de Almeida,
+          unidos pela vontade de aprender e criar. Front-end, back-end ou
+          full-stack - cada um tem seu foco, mas todos compartilhamos a mesma
+          vontade de evoluir na área. Entre projetos práticos, estudos em grupo
+          e muita troca de ideias, estamos sempre buscando aprender coisas novas
+          e aplicar no que fazemos. Sabemos que a área exige dedicação, e é isso
+          que nos motiva todo dia. Nosso objetivo? Virar profissionais
+          capacitados e entregar soluções que fazem diferença através do código.
+        </p>
+        <p><em>#DevWeb #UVA #Tecnologia</em> 💻</p>
+        <div class="integrantes-section">
+          <h2 class="titulo-destaque">Conheça a gente:</h2>
+          <div class="integrantes-container"></div>
+        </div>
+      </div>
+
+      <!-- Carrossel de fotos -->
+      <div class="carrossel-container">
+        <!-- Setas de navegação -->
+        <button class="carrossel-seta esquerda" onclick="moverCarrossel(-1)">
+          ❮
+        </button>
+        <button class="carrossel-seta direita" onclick="moverCarrossel(1)">
+          ❯
+        </button>
+
+        <div class="carrossel-track" id="carrosselTrack">
+          <!-- Foto 1 -->
+          <div class="container-foto">
+            <div class="foto-sombra-interna">
+              <div class="nome-foto">Sophia Ferreira</div>
+              <img src="imagens/foto1.png" alt="Foto 1" />
+            </div>
+          </div>
+
+          <!-- Foto 2 -->
+          <div class="container-foto">
+            <div
+              class="foto-sombra-interna"
+              style="background: linear-gradient(135deg, #64ffda, #9a50a4)"
+            >
+              <div class="nome-foto">Alexia Calabar</div>
+              <img src="imagens/foto2.png" alt="Foto 2" />
+            </div>
+          </div>
+
+          <!-- Foto 3 -->
+          <div class="container-foto">
+            <div
+              class="foto-sombra-interna"
+              style="background: linear-gradient(135deg, #64ffda, #9a50a4)"
+            >
+              <div class="nome-foto">Davi Maciel</div>
+              <img src="imagens/foto3.png" alt="Foto 3" />
+            </div>
+          </div>
+
+          <!-- Foto 4 -->
+          <div class="container-foto">
+            <div
+              class="foto-sombra-interna"
+              style="background: linear-gradient(135deg, #64ffda, #9a50a4)"
+            >
+              <div class="nome-foto">Yasmim Novais</div>
+              <img src="imagens/foto4.png" alt="Foto 4" />
+            </div>
+          </div>
+
+          <!-- Foto 5 -->
+          <div class="container-foto">
+            <div
+              class="foto-sombra-interna"
+              style="background: linear-gradient(135deg, #64ffda, #9a50a4)"
+            >
+              <div class="nome-foto">Luísa Esteves</div>
+              <img src="imagens/foto5.png" alt="Foto 5" />
+            </div>
+          </div>
+        </div>
+
+        <div class="carrossel-nav">
+          <div
+            class="carrossel-indicador ativo"
+            data-index="0"
+            onclick="irParaFoto(0)"
+          ></div>
+          <div
+            class="carrossel-indicador"
+            data-index="1"
+            onclick="irParaFoto(1)"
+          ></div>
+          <div
+            class="carrossel-indicador"
+            data-index="2"
+            onclick="irParaFoto(2)"
+          ></div>
+          <div
+            class="carrossel-indicador"
+            data-index="3"
+            onclick="irParaFoto(3)"
+          ></div>
+          <div
+            class="carrossel-indicador"
+            data-index="4"
+            onclick="irParaFoto(4)"
+          ></div>
+        </div>
+      </div>
+    </main>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
